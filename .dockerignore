@@ -1,0 +1,16 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.db
+data/
+.git/
+.gitignore
+.env
+docs/
+tests/
+README.md
+.vscode/
+.idea/
+database/

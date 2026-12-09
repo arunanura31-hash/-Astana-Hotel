@@ -1,0 +1,23 @@
+# Виртуалды орта — Git-ке жіберілмейді!
+venv/
+.venv/
+env/
+
+# Python кэші
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Дерекқор файлдары — құпия/жеке деректер, Git-ке жіберілмейді
+*.db
+*.sqlite3
+data/
+
+# Құпия кілттер мен баптаулар
+.env
+*.env
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
